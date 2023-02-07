@@ -10,7 +10,7 @@ RoadMap:
 7. filter leaderboard
 8. - make leaderboard a sidebar popout 
 9. Google sso 
-10. deploy on vercel
+10. deploy on AWS
 
 Fixes needed:
 1. better authentication & forms 
