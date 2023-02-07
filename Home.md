@@ -1,18 +1,19 @@
 Welcome to the ByteBucketList wiki!
 
-RoadMap: 
-Google map display
-custom pins 
-Add trip
-point system
-account page
-Add Friends
-filter leaderboard
-- make leaderboard a sidebar popout 
-Google sso 
+RoadMap:
+1. Google map display
+2. custom pins 
+3. Add trip
+4. point system
+5. account page
+6. Add Friends
+7. filter leaderboard
+8. - make leaderboard a sidebar popout 
+9. Google sso 
+10. deploy on vercel
 
 Fixes needed:
-better authentication & forms 
+1. better authentication & forms 
 
 
 
